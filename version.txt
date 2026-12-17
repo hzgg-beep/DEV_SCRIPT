@@ -1,1 +1,1 @@
-8.5.104 DEV (Fixed login key)
+8.6.106 DEV
